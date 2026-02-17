@@ -1,0 +1,151 @@
+body{
+  background:black;
+  color:white;
+  font-family:Segoe UI;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  transition:0.5s;
+}
+
+.container{
+  background:rgba(255,255,255,0.05);
+  padding:40px;
+  border-radius:20px;
+  text-align:center;
+  backdrop-filter:blur(12px);
+  width:350px;
+}
+
+.title{
+  text-shadow:0 0 10px cyan;
+}
+
+.moods{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+  margin:20px 0;
+}
+
+.mood{
+  padding:12px;
+  background:transparent;
+  border:2px solid cyan;
+  color:white;
+  cursor:pointer;
+  border-radius:10px;
+  box-shadow:0 0 10px cyan;
+}
+.happy {
+  border-color: #ffe600;
+  box-shadow: 0 0 15px #ffe600;
+}
+
+.sad {
+  border-color: #00bfff;
+  box-shadow: 0 0 15px #00bfff;
+}
+
+.chill {
+  border-color: #bc13fe;
+  box-shadow: 0 0 15px #bc13fe;
+}
+
+.motivated {
+  border-color: #ff3131;
+  box-shadow: 0 0 15px #ff3131;
+}
+
+.output {
+  margin-top: 30px;
+  font-size: 1.1rem;
+  min-height: 40px;
+  text-shadow: 0 0 8px #bc13fe;
+}
+
+
+
+.controls{
+  margin-top:20px;
+}
+
+#playPause{
+  padding:8px 15px;
+  border:none;
+  background:cyan;
+  cursor:pointer;
+  border-radius:6px;
+  margin-bottom:10px;
+}
+
+/* Visualizer */
+.visualizer{
+  display:flex;
+  justify-content:center;
+  gap:5px;
+  margin-top:20px;
+}
+
+.visualizer span{
+  width:6px;
+  height:20px;
+  background:cyan;
+  animation: bounce 1s infinite ease-in-out;
+}
+
+
+.container {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0, 247, 255, 0.2);
+  width: 90%;
+  max-width: 500px;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px #00f7ff;
+}
+
+.subtitle {
+  margin-bottom: 30px;
+  opacity: 0.8;
+}
+
+.moods {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.mood {
+  padding: 15px;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.mood:hover {
+  transform: scale(1.05);
+}
+
+
+.visualizer span:nth-child(2){animation-delay:0.2s;}
+.visualizer span:nth-child(3){animation-delay:0.4s;}
+.visualizer span:nth-child(4){animation-delay:0.6s;}
+.visualizer span:nth-child(5){animation-delay:0.8s;}
+
+@keyframes bounce{
+  0%,100%{height:20px;}
+  50%{height:50px;}
+}
