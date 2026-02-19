@@ -13,25 +13,25 @@ const moods = {
 happy:{
 bg:"radial-gradient(circle,#332b00,#000)",
 text:"Happiness detected ☀️",
-song:"../audio/1.mp3"
+song:"audio/1.mp3"
 },
 
 sad:{
 bg:"radial-gradient(circle,#001a33,#000)",
 text:"Slow down. You're human 💙",
-song:"../audio/sad.mp3"
+song:"audio/sad.mp3"
 },
 
 chill:{
 bg:"radial-gradient(circle,#1a0033,#000)",
 text:"Relax mode activated 😌",
-song:"../audio/chill.mp3"
+song:"audio/chill.mp3"
 },
 
 motivated:{
 bg:"radial-gradient(circle,#330000,#000)",
 text:"Focus locked 🔥",
-song:"../audio/motivated.mp3"
+song:"audio/motivated.mp3"
 }
 };
 
